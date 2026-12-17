@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Local screenshot question",
+    "description": "Adds a Screenshot question camera button to the chat composer toolbar. Click it, press the configurable in-DSH shortcut (Ctrl+Alt+S by default, editable in Settings → Shortcuts), or press global Ctrl+Alt+S while another app is in front and DSH is running in the background to freeze the screen and drag a region. The area outside dims; the selection has a thin blue outline and eight round white-and-blue handles; Esc or right-click cancels. A light rounded bar above the selection shows the live width × height plus Rounded corner and Shadow sliders (0–100), and the light bar below holds only a red X (cancel, left) and a green tick (confirm, rightmost). Drag the handles to resize or drag inside to move. The tick or Enter copies the screenshot to the Windows clipboard only — it does not add a draft or send anything; paste it yourself with Ctrl+V. Corner and shadow at 0 output JPEG; raising them exports a transparent PNG with rounded corners/shadow (dimensions include shadow margin, longest edge capped at 1800px). The red X, Esc, or right-click closes without copying or attaching. The global hotkey works only while DSH is running; the background helper exits with DSH. Windows only; captures stay on this machine with no network upload or telemetry."
+  }
+}
