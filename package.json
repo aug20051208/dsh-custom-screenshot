@@ -1,6 +1,6 @@
 {
   "name": "dsh-custom-screenshot",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "private": true,
   "description": "Local Windows screenshot-to-question camera button for the DeepSeek Harness composer.",
   "license": "MIT",
@@ -17,6 +17,7 @@
     "./icon": "./icon.svg"
   },
   "files": [
+    "LICENSE",
     "index.js",
     "client.js",
     "cordis.patch.yml",
@@ -28,7 +29,7 @@
     "README.md"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.2"
+    "dsh": "^0.4.0-rc.1"
   },
   "dsh": {
     "bundle": {

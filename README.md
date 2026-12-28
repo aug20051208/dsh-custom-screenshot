@@ -1,6 +1,6 @@
 # dsh-custom-screenshot
 
-只在本机使用的 DeepSeek Harness 截图提问插件（Windows Desktop，DSH `0.3.0-rc.2`）。
+只在本机使用的 DeepSeek Harness 截图提问插件（Windows Desktop，当前适配 DSH `0.4.0-rc.1`；最低版本声明为 `^0.4.0-rc.1`）。
 
 ## 功能
 
